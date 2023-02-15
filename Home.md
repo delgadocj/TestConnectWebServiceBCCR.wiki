@@ -56,8 +56,8 @@ String result = myTestObject.ObtenerIndicadoresEconomicosXML(
 ```
 The parameters are:
 * Code: code of the economic indicador. You can find the complete list of codes [here](https://gee.bccr.fi.cr/Indicadores/Suscripciones/UI/ConsultaIndicadores/ObtenerArchivo).
-* StartDate: start date of historical serie of economic indicator.
-* EndDate: end date of historical serie of economic indicator.
+* StartDate: start date of historical serie of economic indicator. The required format is dd/MM/yyyy.
+* EndDate: end date of historical serie of economic indicator. The required format is dd/MM/yyyy.
 * Name: your name.
 * Sub-levels: sub-levels of economic indicador. Only to some codes. Valid values: S=Yes, N=No.
 * Email: your email.
