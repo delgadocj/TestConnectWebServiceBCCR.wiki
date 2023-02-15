@@ -27,5 +27,43 @@
 
 ![image](https://user-images.githubusercontent.com/125404079/218874908-bc56588c-4d72-4df3-b6a5-fd27a3f7faa3.png)
 
+# How use the web service
 
+* To subscribe to the economic indicators web service of Central Bank of Costa Rica, enter the following address:
+[https://www.bccr.fi.cr/indicadores-economicos/servicio-web](https://www.bccr.fi.cr/indicadores-economicos/servicio-web)
 
+<div style="background: #efd9fd; color:black; padding: 10px; margin-bottom: 20px;">
+    <span>&#9432; <b>Note</b></span>
+
+   You must receive an email with your token and a link to activate it.
+    </div>
+
+* The official URL of the web service of Central Bank of Costa Rica is:
+[https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx](https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx)
+
+* Next a example of code to consume the web service:
+``` CSharp
+wsindicadoreseconomicos.wsindicadoreseconomicos myTestObject = new wsindicadoreseconomicos.wsindicadoreseconomicos();
+
+String result = myTestObject.ObtenerIndicadoresEconomicosXML(
+                        [Code], 
+                        [StartDate], 
+                        [EndDate], 
+                        [Name], 
+                        [Sub-levels], 
+                        [Email], 
+                        [Token]);
+```
+The parameters are:
+* Code: code of the economic indicador. You can find the complete list of codes [here](https://gee.bccr.fi.cr/Indicadores/Suscripciones/UI/ConsultaIndicadores/ObtenerArchivo).
+* StartDate: start date of historical serie of economic indicator.
+* EndDate: end date of historical serie of economic indicator.
+* Name: your name.
+* Sub-levels: sub-levels of economic indicador. Only to some codes. Valid values: S=Yes, N=No.
+* Email: your email.
+* Token: your token.
+
+# How use this app
+You can build and run this app to test the web service. Next an example of execution:
+
+![image](https://user-images.githubusercontent.com/125404079/219147980-71b5ff18-94d0-45bf-ae46-d889cdd33adf.png)
