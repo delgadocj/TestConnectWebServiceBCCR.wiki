@@ -1,3 +1,14 @@
+# How to create a windows client to consume a web service in Visual Studio 2022
+
+1. Open Visual Studio and choose the option **"Create a new project"**
+![image](https://user-images.githubusercontent.com/125404079/219089316-812c3f58-897a-4abd-b281-f2fb1801795b.png)
+
+2. Type windows in the search bar and choose the template **"Windows Forms App (.NET Framework)"**.
+
+![image](https://user-images.githubusercontent.com/125404079/219090241-8dea9e67-9ed9-4e19-8941-5067e56e6612.png)
+
+**Note:** the template **"Windows Forms App"** (without .NET Framework) use NET Core and it is more oriented to consume APIs and WCF Services.
+
 # How to add the web service reference in Visual Studio 2022
 
 1. Right click on the solution and choose **Add --> Service Reference...**
