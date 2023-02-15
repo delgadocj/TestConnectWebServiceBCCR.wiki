@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/125404079/218872982-ce0294b9-edde-43fc-b867-d1ba9697a76e.png)
 
-4. On the screen displayed paste the URL of the webservice [https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx](https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx) in the field URL. Then click the go button. Set a name to the reference in the field "Web reference name" and click the button Add Reference
+4. On the screen displayed paste the URL of the webservice [https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx](https://gee.bccr.fi.cr/Indicadores/Suscripciones/WS/wsindicadoreseconomicos.asmx) in the field URL. Then click the go button. Set a name to the reference in the field **"Web reference name"** and click the button **"Add Reference"**.
 
 ![image](https://user-images.githubusercontent.com/125404079/218874908-bc56588c-4d72-4df3-b6a5-fd27a3f7faa3.png)
 
